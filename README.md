@@ -5,13 +5,13 @@
 
 ## Photo of the day
   
-  <a href="https://unsplash.com/photos/close-view-of-electric-guitar-42CnGj9MA1E"><img width="720" src="https://images.unsplash.com/photo-1572983573896-30972927d9d6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1OTQ0OTd8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTU5MzMxNzV8&ixlib=rb-4.1.0&q=80&w=1080" alt="close view of electric guitar"></a>
+  <a href="https://unsplash.com/photos/a-hand-holding-a-gun-AIFYogsqWf4"><img width="720" src="https://images.unsplash.com/photo-1670601109805-b51163c8f3e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1OTQ0OTd8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYwMjAxODF8&ixlib=rb-4.1.0&q=80&w=1080" alt="a hand holding a gun"></a>
   
-  <em>close view of electric guitar</em>
+  <em>a hand holding a gun</em>
   
-  <em>Explorer and christmas lights</em>
+  <em></em>
 
-  Photo by [Yurii Stupen](null) on [unsplash.com](https://unsplash.com/) • [Instagram](https://instagram.com/yurii.stupen)
+  Photo by [Yuka Tanaka](https://www.instagram.com/y_chitchi_photo) on [unsplash.com](https://unsplash.com/) • [Instagram](https://instagram.com/y_chitchi_photo) / [portfolio](https://www.instagram.com/y_chitchi_photo)
   
   Taken at Unknown • 
   
@@ -22,11 +22,11 @@
   
 | Parameter     | Value |
 | ------------- | ----- |
-| Camera Model  | Canon EOS 1200D |
-| Exposure Time | 0.5 |
-| Aperture      | null |
-| Focal Length  | 50.0 |
-| ISO           | 100 |
+| Camera Model  | ILCE-6400 |
+| Exposure Time | 1/50 |
+| Aperture      | 2.8 |
+| Focal Length  | 32.0 |
+| ISO           | 1000 |
 | Location      | Unknown (null) |
 | Coordinates   | Latitude null, Longitude null |
 
