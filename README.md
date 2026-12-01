@@ -5,13 +5,13 @@
 
 ## Photo of the day
   
-  <a href="https://unsplash.com/photos/a-hand-holding-a-gun-AIFYogsqWf4"><img width="720" src="https://images.unsplash.com/photo-1670601109805-b51163c8f3e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1OTQ0OTd8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYwMjAxODF8&ixlib=rb-4.1.0&q=80&w=1080" alt="a hand holding a gun"></a>
+  <a href="https://unsplash.com/photos/black-and-white-electric-guitar-TW-wknV1oZo"><img width="720" src="https://images.unsplash.com/photo-1625159510807-03f1d1b52bff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1OTQ0OTd8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxMDY1NDh8&ixlib=rb-4.1.0&q=80&w=1080" alt="black and white electric guitar"></a>
   
-  <em>a hand holding a gun</em>
+  <em>black and white electric guitar</em>
   
   <em></em>
 
-  Photo by [Yuka Tanaka](https://www.instagram.com/y_chitchi_photo) on [unsplash.com](https://unsplash.com/) • [Instagram](https://instagram.com/y_chitchi_photo) / [portfolio](https://www.instagram.com/y_chitchi_photo)
+  Photo by [Tyler Clemmensen](http://www.Instagram.com/tyler_clemmensen) on [unsplash.com](https://unsplash.com/) • [Instagram](https://instagram.com/tyler_clemmensen) / [portfolio](http://www.Instagram.com/tyler_clemmensen)
   
   Taken at Unknown • 
   
@@ -22,10 +22,10 @@
   
 | Parameter     | Value |
 | ------------- | ----- |
-| Camera Model  | ILCE-6400 |
-| Exposure Time | 1/50 |
-| Aperture      | 2.8 |
-| Focal Length  | 32.0 |
+| Camera Model  | NIKON D5200 |
+| Exposure Time | 1/25 |
+| Aperture      | 5.6 |
+| Focal Length  | 55.0 |
 | ISO           | 1000 |
 | Location      | Unknown (null) |
 | Coordinates   | Latitude null, Longitude null |
