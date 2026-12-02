@@ -5,13 +5,13 @@
 
 ## Photo of the day
   
-  <a href="https://unsplash.com/photos/black-and-white-electric-guitar-TW-wknV1oZo"><img width="720" src="https://images.unsplash.com/photo-1625159510807-03f1d1b52bff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1OTQ0OTd8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxMDY1NDh8&ixlib=rb-4.1.0&q=80&w=1080" alt="black and white electric guitar"></a>
+  <a href="https://unsplash.com/photos/electric-guitar-body-with-toggle-switch-z_y3Noz4_Ro"><img width="720" src="https://images.unsplash.com/photo-1794373145858-086d3032aba5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1OTQ0OTd8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxOTI4Mjd8&ixlib=rb-4.1.0&q=80&w=1080" alt="A close-up of an electric guitar body with a toggle switch and humbucker pickups"></a>
   
-  <em>black and white electric guitar</em>
+  <em>A close-up of an electric guitar body with a toggle switch and humbucker pickups</em>
   
   <em></em>
 
-  Photo by [Tyler Clemmensen](http://www.Instagram.com/tyler_clemmensen) on [unsplash.com](https://unsplash.com/) • [Instagram](https://instagram.com/tyler_clemmensen) / [portfolio](http://www.Instagram.com/tyler_clemmensen)
+  Photo by [Lee Peterson](http://ljpuk.net) on [unsplash.com](https://unsplash.com/) • [Instagram](https://instagram.com/ljpukcymru) / [portfolio](http://ljpuk.net)
   
   Taken at Unknown • 
   
@@ -22,11 +22,11 @@
   
 | Parameter     | Value |
 | ------------- | ----- |
-| Camera Model  | NIKON D5200 |
-| Exposure Time | 1/25 |
+| Camera Model  | ILCE-6700 |
+| Exposure Time | 1/80 |
 | Aperture      | 5.6 |
-| Focal Length  | 55.0 |
-| ISO           | 1000 |
+| Focal Length  | 126.0 |
+| ISO           | 6400 |
 | Location      | Unknown (null) |
 | Coordinates   | Latitude null, Longitude null |
 
