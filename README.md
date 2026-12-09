@@ -5,15 +5,15 @@
 
 ## Photo of the day
   
-  <a href="https://unsplash.com/photos/black-and-white-electric-guitar-TW-wknV1oZo"><img width="720" src="https://images.unsplash.com/photo-1625159510807-03f1d1b52bff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1OTQ0OTd8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY3MTA3ODR8&ixlib=rb-4.1.0&q=80&w=1080" alt="black and white electric guitar"></a>
+  <a href="https://unsplash.com/photos/black-electric-guitar-d96W1K0kgEM"><img width="720" src="https://images.unsplash.com/photo-1532543639288-75370b72d9e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1OTQ0OTd8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY3OTc0MzN8&ixlib=rb-4.1.0&q=80&w=1080" alt="black electric guitar"></a>
   
-  <em>black and white electric guitar</em>
+  <em>black electric guitar</em>
   
   <em></em>
 
-  Photo by [Tyler Clemmensen](http://www.Instagram.com/tyler_clemmensen) on [unsplash.com](https://unsplash.com/) • [Instagram](https://instagram.com/tyler_clemmensen) / [portfolio](http://www.Instagram.com/tyler_clemmensen)
+  Photo by [freestocks](https://freestocks.org) on [unsplash.com](https://unsplash.com/) • [Instagram](https://instagram.com/freestocks) / [portfolio](https://freestocks.org) / [Twitter](https://twitter.com/FreestocksOrg)
   
-  Taken at Unknown • 
+  Taken at Warsaw, Poland • [Google Maps](https://www.google.com/maps/search/?api=1&query=52.2296756,21.0122287)
   
   ---
   
@@ -22,13 +22,13 @@
   
 | Parameter     | Value |
 | ------------- | ----- |
-| Camera Model  | NIKON D5200 |
-| Exposure Time | 1/25 |
-| Aperture      | 5.6 |
-| Focal Length  | 55.0 |
+| Camera Model  | Canon EOS 6D |
+| Exposure Time | 1/125 |
+| Aperture      | 4.0 |
+| Focal Length  | 85.0 |
 | ISO           | 1000 |
-| Location      | Unknown (null) |
-| Coordinates   | Latitude null, Longitude null |
+| Location      | Warsaw, Poland (Poland) |
+| Coordinates   | Latitude 52.2296756, Longitude 21.0122287 |
 
 </details>
 
