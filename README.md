@@ -5,15 +5,15 @@
 
 ## Photo of the day
   
-  <a href="https://unsplash.com/photos/black-electric-guitar-d96W1K0kgEM"><img width="720" src="https://images.unsplash.com/photo-1532543639288-75370b72d9e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1OTQ0OTd8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY3OTc0MzN8&ixlib=rb-4.1.0&q=80&w=1080" alt="black electric guitar"></a>
+  <a href="https://unsplash.com/photos/brown-electric-guitar-gvYaP-wAaDs"><img width="720" src="https://images.unsplash.com/photo-1565829577122-f1c838600f52?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1OTQ0OTd8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY4ODM4OTl8&ixlib=rb-4.1.0&q=80&w=1080" alt="brown electric guitar"></a>
   
-  <em>black electric guitar</em>
+  <em>brown electric guitar</em>
   
-  <em></em>
+  <em>Gibson 1958 Les Paul Standard Sunburst Slash of Guns N Roses</em>
 
-  Photo by [freestocks](https://freestocks.org) on [unsplash.com](https://unsplash.com/) • [Instagram](https://instagram.com/freestocks) / [portfolio](https://freestocks.org) / [Twitter](https://twitter.com/FreestocksOrg)
+  Photo by [Caught In Joy](https://caughtinjoy.com) on [unsplash.com](https://unsplash.com/) • [Instagram](https://instagram.com/caught_in_joy) / [portfolio](https://caughtinjoy.com) / [Twitter](https://twitter.com/caughtinjoy)
   
-  Taken at Warsaw, Poland • [Google Maps](https://www.google.com/maps/search/?api=1&query=52.2296756,21.0122287)
+  Taken at Unknown • 
   
   ---
   
@@ -22,13 +22,13 @@
   
 | Parameter     | Value |
 | ------------- | ----- |
-| Camera Model  | Canon EOS 6D |
-| Exposure Time | 1/125 |
-| Aperture      | 4.0 |
-| Focal Length  | 85.0 |
-| ISO           | 1000 |
-| Location      | Warsaw, Poland (Poland) |
-| Coordinates   | Latitude 52.2296756, Longitude 21.0122287 |
+| Camera Model  | Canon EOS M50 |
+| Exposure Time | 1/60 |
+| Aperture      | null |
+| Focal Length  | 0.0 |
+| ISO           | 800 |
+| Location      | Unknown (null) |
+| Coordinates   | Latitude null, Longitude null |
 
 </details>
 
