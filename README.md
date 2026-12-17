@@ -5,13 +5,13 @@
 
 ## Photo of the day
   
-  <a href="https://unsplash.com/photos/black-whiskered-single-cutaway-electric-guitar-YStboKiFPVw"><img width="720" src="https://images.unsplash.com/photo-1516924962500-2b4b3b99ea02?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1OTQ0OTd8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc0MDE4NTd8&ixlib=rb-4.1.0&q=80&w=1080" alt="black whiskered single-cutaway electric guitar"></a>
+  <a href="https://unsplash.com/photos/close-view-of-electric-guitar-42CnGj9MA1E"><img width="720" src="https://images.unsplash.com/photo-1572983573896-30972927d9d6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1OTQ0OTd8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc0ODgyODV8&ixlib=rb-4.1.0&q=80&w=1080" alt="close view of electric guitar"></a>
   
-  <em>black whiskered single-cutaway electric guitar</em>
+  <em>close view of electric guitar</em>
   
-  <em>Limitied Edition</em>
+  <em>Explorer and christmas lights</em>
 
-  Photo by [Jeremy Allouche](http://instagram.com/jerroams) on [unsplash.com](https://unsplash.com/) • [Instagram](https://instagram.com/jerroams) / [portfolio](http://instagram.com/jerroams)
+  Photo by [Yurii Stupen](null) on [unsplash.com](https://unsplash.com/) • [Instagram](https://instagram.com/yurii.stupen)
   
   Taken at Unknown • 
   
@@ -22,11 +22,11 @@
   
 | Parameter     | Value |
 | ------------- | ----- |
-| Camera Model  | null |
-| Exposure Time | null |
+| Camera Model  | Canon EOS 1200D |
+| Exposure Time | 0.5 |
 | Aperture      | null |
-| Focal Length  | null |
-| ISO           | null |
+| Focal Length  | 50.0 |
+| ISO           | 100 |
 | Location      | Unknown (null) |
 | Coordinates   | Latitude null, Longitude null |
 
