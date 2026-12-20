@@ -5,13 +5,13 @@
 
 ## Photo of the day
   
-  <a href="https://unsplash.com/photos/brown-and-black-guitars-BWL5hMXBhcQ"><img width="720" src="https://images.unsplash.com/photo-1568827441676-76004aa95f49?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1OTQ0OTd8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc2NjA5MzN8&ixlib=rb-4.1.0&q=80&w=1080" alt="brown and black guitars"></a>
+  <a href="https://unsplash.com/photos/electric-guitar-body-with-toggle-switch-z_y3Noz4_Ro"><img width="720" src="https://images.unsplash.com/photo-1794373145858-086d3032aba5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1OTQ0OTd8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc3NDczODV8&ixlib=rb-4.1.0&q=80&w=1080" alt="A close-up of an electric guitar body with a toggle switch and humbucker pickups"></a>
   
-  <em>brown and black guitars</em>
+  <em>A close-up of an electric guitar body with a toggle switch and humbucker pickups</em>
   
-  <em>Perfect 4K Guitar Wallpaper for desktop.</em>
+  <em></em>
 
-  Photo by [Yurii Stupen](null) on [unsplash.com](https://unsplash.com/) • [Instagram](https://instagram.com/yurii.stupen)
+  Photo by [Lee Peterson](http://ljpuk.net) on [unsplash.com](https://unsplash.com/) • [Instagram](https://instagram.com/ljpukcymru) / [portfolio](http://ljpuk.net)
   
   Taken at Unknown • 
   
@@ -22,11 +22,11 @@
   
 | Parameter     | Value |
 | ------------- | ----- |
-| Camera Model  | Canon EOS 1200D |
-| Exposure Time | 1/160 |
-| Aperture      | null |
-| Focal Length  | 50.0 |
-| ISO           | 800 |
+| Camera Model  | ILCE-6700 |
+| Exposure Time | 1/80 |
+| Aperture      | 5.6 |
+| Focal Length  | 126.0 |
+| ISO           | 6400 |
 | Location      | Unknown (null) |
 | Coordinates   | Latitude null, Longitude null |
 
